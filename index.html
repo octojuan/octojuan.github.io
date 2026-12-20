@@ -20,6 +20,10 @@
   nav.top a { text-decoration: none; font-weight: 600; font-size: 15px; }
   .name { color: var(--deep); font-family: Fraunces, Georgia, serif; font-size: 19px; }
   header.hero { background: var(--ground); padding: 80px 0 64px; }
+  .herorow { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 32px 56px; }
+  .herorow > div { flex: 1 1 520px; min-width: 0; }
+  .photo { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 6px solid #FFFFFF; box-shadow: 0 12px 32px rgba(36, 82, 122, 0.18); flex: none; }
+  @media (max-width: 640px) { .photo { width: 150px; height: 150px; } }
   header.hero h1 { font-size: clamp(40px, 6vw, 64px); margin: 10px 0 12px; }
   .headline { font-size: 22px; font-weight: 600; color: var(--blue); margin: 0 0 18px; }
   .lede { font-size: 19px; color: #34495C; max-width: 740px; margin: 0; }
@@ -76,7 +80,8 @@
 </nav>
 
 <header class="hero" id="top">
-  <div class="wrap">
+  <div class="wrap herorow">
+    <div>
     <div class="eyebrow">About me</div>
     <h1>Lissa Juan Miller</h1>
     <p class="headline">Product and Product Marketing Leader · AI, Platforms &amp; Healthcare</p>
@@ -86,6 +91,8 @@
       <a class="cta ghost" href="https://linkedin.com/in/lissa-juan-miller-468725">LinkedIn</a>
       <a class="cta ghost" href="https://github.com/octojuan">GitHub</a>
     </div>
+    </div>
+    <img class="photo" src="lissa.jpg" alt="Lissa Juan Miller">
   </div>
 </header>
 
